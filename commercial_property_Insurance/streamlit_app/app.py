@@ -127,7 +127,7 @@ def process_files(files, rec):
 
 with st.sidebar:
     st.markdown("## QuoteOps")
-    page = st.radio("Workspace",["Manager dashboard","Submission queue","Submission workbench","Document intelligence","Metrics & evaluation"])
+    page = st.radio("Workspace",["Manager dashboard","Submission queue","Submission workbench","Document intelligence"])
     st.divider()
     st.caption("CASE 01 · STAGE 1 PROTOTYPE")
     st.caption("AI-assisted extraction and data normalisation; deterministic controls and human decisions.")
@@ -211,6 +211,10 @@ elif page == "Submission workbench":
             st.markdown("#### Extracted property information")
             with st.form("field_review"):
                 edited = {}
+                h1,h2,h3 = st.columns([1.1,1.5,.65])
+                h1.markdown("**Field**")
+                h2.markdown("**Extracted value**")
+                h3.markdown('<span title="This score measures the extraction system’s confidence in reading the source document. It is not a measure of the property’s safety, risk, or insurability.">**Extraction confidence ⓘ**</span>', unsafe_allow_html=True)
                 for field,value in rec.get("extracted",{}).items():
                     c1,c2,c3 = st.columns([1.1,1.5,.65])
                     c1.write(field)
@@ -352,30 +356,6 @@ elif page == "Document intelligence":
                 st.dataframe(pd.DataFrame([{"Field":k,"Extracted value":v,"Confidence":rec.get("confidence",{}).get(k,0),"Source":rec.get("sources",{}).get(k,"")} for k,v in rec["extracted"].items()]),hide_index=True,use_container_width=True)
     else:
         st.caption("No submissions available yet.")
-
-elif page == "Metrics & evaluation":
-    st.subheader("Evaluation scorecard")
-    targets = pd.DataFrame([
-        ["Critical-field extraction accuracy","≥98%","Labelled submission test set"],
-        ["All-field extraction accuracy","≥95%","Labelled submission test set"],
-        ["Document classification accuracy","≥95%","By document type"],
-        ["Broker column mapping accuracy","≥95%","By broker template"],
-        ["Claims matching accuracy","≥98%","Human-verified property match"],
-        ["High-risk referral recall","≥98%","Safety guardrail"],
-        ["Referral precision","≥85%","Avoid excessive false referrals"],
-        ["Processing time","≤2 min","Per submission under agreed load"],
-        ["Safe 24-hour quote rate","≥80%","North-star outcome"],
-        ["Mandatory referral compliance","100%","No automated bypass"]
-    ],columns=["Metric","Planning target","Evaluation method"])
-    st.dataframe(targets,hide_index=True,use_container_width=True)
-    st.caption("Targets are provisional PRD targets. This prototype does not claim model accuracy or insurer performance.")
-    events = [e for r in records for e in r.get("events",[])]
-    names = ["Submission received","Document processing completed","Field correction","Underwriter decision"]
-    counts = pd.DataFrame([{"Event":n,"Count":sum(e["action"]==n for e in events)} for n in names])
-    st.markdown("#### Instrumented prototype events")
-    st.plotly_chart(px.bar(counts,x="Event",y="Count"),use_container_width=True)
-    audit = [{"application_id":r["id"],"insured":r["insured"],"broker":r["broker"],"status":r["status"],"risk":r["risk"],"received":r["received"],"events":json.dumps(r.get("events",[]))} for r in records]
-    st.download_button("Export application and audit log",pd.DataFrame(audit).to_csv(index=False).encode(),"quoteops_audit_log.csv","text/csv")
 
 st.divider()
 st.markdown('<p class="muted">QuoteOps prototype · Repository source contains design documents, not production models or datasets. Synthetic examples and baseline parsers only. No live OCR/LLM, claims, catastrophe model or insurer rating integrations. No automated approval, decline, pricing or photo hazard tagging. Underwriters retain all decisions.</p>',unsafe_allow_html=True)
