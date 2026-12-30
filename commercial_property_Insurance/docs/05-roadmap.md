@@ -56,63 +56,53 @@
 
 **Exit outcome:** Managers and brokers have better workflow visibility, and CAT model outputs can be incorporated where vendor access, licensing, data readiness, and model governance allow.
 
-## 2. Provisional Gantt chart
 
-The chart below is a renderable Mermaid Gantt diagram. Each task is positioned against the 12 two-week sprints; overlapping bars represent parallel workstreams.
+The following chart maps the 15 user stories and supporting engineering activities across 24 weeks.
 
-> **Timeline convention:** Because no calendar start date has been agreed, the chart uses **4 January 2027** as an illustrative planning anchor. The week and sprint numbers are the source of truth; replace the anchor date once the project start is confirmed.
+Each block represents an active 2-week sprint. Overlapping stages indicate parallel workstreams.
 
-**Legend:** Stage 1 = green; Stage 2 = blue; Stage 3 = orange; Stage 4 = purple. Discovery and architecture are shown in neutral grey.
+**Timeline:** 24 weeks | 12 two-week sprints  
+**Illustrative start date:** 4 January 2027
 
 ```mermaid
 gantt
     title 24-week delivery roadmap (12 two-week sprints)
     dateFormat YYYY-MM-DD
     axisFormat %d %b
-    tickInterval 2week
 
     section Foundation
-    Discovery and requirements             :foundation, 2027-01-04, 4w
-    Architecture and data assessment      :architecture, 2027-01-04, 4w
+    Discovery and requirements              :foundation, 2027-01-04, 4w
+    Architecture and data assessment        :architecture, 2027-01-04, 4w
 
-    section Stage 1 — Absolute MVP
-    US-01 — Automated information extraction :s1a, 2027-01-18, 6w
-    US-02 — Spreadsheet standardization      :s1b, 2027-02-01, 4w
-    US-13 — Historical claims and property info :s1c, 2027-02-01, 4w
-    US-08 — High-risk application monitoring :s1d, 2027-02-15, 4w
-    MVP integration, UAT and release        :s1m, 2027-02-15, 2w
+    section Stage 1 - Absolute MVP
+    US-01 Document extraction               :s1a, 2027-01-18, 6w
+    US-02 Format standardization            :s1b, 2027-02-01, 4w
+    US-13 Claims data integration           :s1c, 2027-02-01, 4w
+    US-08 High-risk monitoring              :s1d, 2027-02-15, 4w
+    MVP integration and UAT                 :s1e, 2027-02-15, 2w
 
-    section Stage 2 — Application validation and workflow
-    US-03 — Centralized underwriting workspace :s2a, 2027-03-01, 4w
-    US-04 — Missing/conflicting information    :s2b, 2027-03-15, 4w
-    US-09 — Broker document submission         :s2c, 2027-03-15, 4w
-    US-10 — Broker notifications               :s2d, 2027-03-29, 2w
-    Stage 2 integration, UAT and release       :s2m, 2027-03-29, 2w
+    section Stage 2 - Application workflow
+    US-03 Centralized workspace             :s2a, 2027-03-01, 4w
+    US-04 Data validation                   :s2b, 2027-03-15, 4w
+    US-09 Broker submission                 :s2c, 2027-03-15, 4w
+    US-10 Broker notifications              :s2d, 2027-03-29, 2w
+    Stage 2 integration and UAT             :s2e, 2027-03-29, 2w
 
-    section Stage 3 — Risk assessment enhancement
-    US-12 — Structured COPE information        :s3a, 2027-03-29, 4w
-    US-05 — AI underwriting recommendations    :s3b, 2027-04-12, 4w
-    US-07 — Quote turnaround and workload      :s3c, 2027-04-12, 4w
-    US-15 — Risk flagging and assessment sharing :s3d, 2027-04-26, 4w
-    Stage 3 integration, UAT and release       :s3m, 2027-05-10, 2w
+    section Stage 3 - Risk enhancement
+    US-12 Structured COPE information       :s3a, 2027-03-29, 4w
+    US-05 AI recommendations                 :s3b, 2027-04-12, 4w
+    US-07 Turnaround and workload tracking  :s3c, 2027-04-12, 4w
+    US-15 Risk flagging and assessment      :s3d, 2027-04-26, 4w
+    Stage 3 integration and UAT             :s3e, 2027-05-10, 2w
 
-    section Stage 4 — Advanced intelligence and experience
-    US-06 — Management dashboard               :s4a, 2027-05-10, 4w
-    US-11 — Broker application tracking        :s4b, 2027-05-24, 2w
-    US-14 — CAT model integration and explainable scoring :s4c, 2027-05-10, 6w
-    Final testing, deployment and handover     :s4m, 2027-06-07, 2w
-
-    classDef stage1 fill:#16a34a,stroke:#15803d,color:#ffffff
-    classDef stage2 fill:#3b82f6,stroke:#2563eb,color:#ffffff
-    classDef stage3 fill:#d97706,stroke:#b45309,color:#ffffff
-    classDef stage4 fill:#8b5cf6,stroke:#7c3aed,color:#ffffff
-    classDef foundation fill:#64748b,stroke:#475569,color:#ffffff
-    class foundation,architecture foundation
-    class s1a,s1b,s1c,s1d,s1m stage1
-    class s2a,s2b,s2c,s2d,s2m stage2
-    class s3a,s3b,s3c,s3d,s3m stage3
-    class s4a,s4b,s4c,s4m stage4
+    section Stage 4 - Advanced experience
+    US-06 Management dashboard              :s4a, 2027-05-10, 4w
+    US-11 Broker application tracking       :s4b, 2027-05-24, 2w
+    US-14 CAT model integration             :s4c, 2027-05-10, 6w
+    Final testing and deployment 
 ```
+
+**Legend:** Stage 1 = green; Stage 2 = blue; Stage 3 = orange; Stage 4 = purple. Discovery and architecture are shown in neutral grey.
 
 **Schedule note:** Stages intentionally overlap so the next workstream can begin while the previous stage completes integration, UAT, and release activities. The chart is a planning view, not a confirmed engineering estimate. US-14 remains conditional on CAT model provider access, licensing, input-data readiness, and model governance.
 
