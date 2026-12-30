@@ -59,8 +59,8 @@ Goal: Evaluate applications accurately and generate quotes faster.
 
 #### User Stories
 
-| **ID**                   | **User story**                                                                                                                                                                                                                                          | **Priority** |
-| US-01                    | As an Underwriting Analyst, I want the system to **automatically extract relevant information** from uploaded PDFs, Excel files and other documents, so that I can reduce manual data entry.                                                            | Must Have    |
+| **ID** | **User story** | **Priority** |
+| US-01 | As an Underwriting Analyst, I want the system to **automatically extract relevant information** from uploaded PDFs, Excel files and other documents, so that I can reduce manual data entry. | Must Have |
 | US-02                    | As an Underwriting Analyst, I want the system to recognize and **standardize information from different broker spreadsheet formats**, so that I can process applications without manually rearranging data.                                             | Must Have    |
 | US-03                    | As an Underwriting Analyst, I want to **view all application details**, **historical claims and property information** in one centralized workspace, so that I can evaluate applications without switching between multiple tools.                      | Should Have  |
 | US-04                    | As an Underwriting Analyst, I want the system to **highlight missing**, **inconsistent** or **conflicting information**, so that I can request corrections before proceeding with underwriting.                                                         | Must Have    |
