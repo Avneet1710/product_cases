@@ -27,7 +27,12 @@ underwriting risk controls.
 
 **Formula:**
 
-$$ Safe 24-Hour Quote Rate = (Eligible applications quoted within 24 hours and passing risk controls / Total eligible applications) × 100 $$
+$$
+\text{Safe 24-Hour Quote Rate} =
+\frac{\text{Eligible applications quoted within 24 hours and passing risk controls}}
+     {\text{Total eligible applications}}
+\times 100
+$$
 
   ------------------------------------------------------------------------
   Measure                              Case baseline Provisional target /
