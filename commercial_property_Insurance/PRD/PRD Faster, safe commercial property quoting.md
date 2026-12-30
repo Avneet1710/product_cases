@@ -198,13 +198,13 @@ Stage 0 closes every decision needed before build. For each one, compare the **c
 - **Choice A: current Stage 1** (extraction, spreadsheet mapping, claims history, manager review). Smallest build, but no upload and no missing-data check.
 - **Choice B: Stage 1 plus US-04 and US-09.** Safer and usable end to end, with more build time.
 
-Decision taken:
+Decision taken: **current Stage 1**
 
-Why:
+Why: MVP is considered as a proof of concept for the solution solving main points of UW Analysts, there upload and receiving of documents is not the main issue that is the bottleneck but the non-standard formatting of the documents received from the brokers is. Therefore MVP or stage 1 is solving for the standardization of the documents
 
 Owner and date:
 
-Status: Open
+Status: Decided
 
 #### D2. What counts as high risk on day one?
 
@@ -212,13 +212,13 @@ Status: Open
 - **Choice B: rules plus analyst flags (US-15 pulled forward).** Catches judgement cases, adds analyst workload.
 - **Choice C: risk score model.** Needs claims outcomes and explainability, so it cannot lead the MVP.
 
-Decision taken:
+Decision taken: **risk score model**
 
-Why:
+Why: The P&C Insurance risk is not just the claim history or the UW human judgement, the actuarial and catastrophic modeling solutions are standard in analyzing and explain the Risk for insuring an property for any Risks and generating the final quotes, hence certain rules can’t be made to highlight what is the high risk on day 1. However, once we have the scores on the account, we then can create an intelligent solution to help the UWs.
 
 Owner and date:
 
-Status: Open
+Status: Revisit
 
 ### Block decisions
 
