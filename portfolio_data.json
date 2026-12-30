@@ -153,8 +153,19 @@
     "section_title": "My Journey",
     "source_url": "https://lnkd.in/p/gCyKdCZy",
     "placement": "Dedicated portfolio section, separate from LinkedIn Posts.",
-    "source_content_status": "Personal story link supplied; content could not be verified from the short URL.",
-    "published_narrative": null,
+    "source_content_status": "Original personal story supplied by the portfolio owner; narrative published in the My Journey section.",
+    "published_narrative": {
+      "quote": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+      "themes": [
+        "Early family business and restaurant entrepreneurship near Delhi University's North Campus",
+        "Economics education and student leadership at Delhi University",
+        "InsurTech and UnitedHealth Group experience applying AI/ML in healthcare and marketing",
+        "Cycling as a lesson in persistence, including a 115+ kilometre personal milestone",
+        "Decision to pursue management education at IIM Ahmedabad",
+        "Current interest in combining business, data and AI product strategy"
+      ],
+      "editorial_note": "The website version is edited for web readability while preserving the story's key experiences and meaning."
+    },
     "known_profile_facts": {
       "education": "IIM Ahmedabad alumnus",
       "professional_experience": [
