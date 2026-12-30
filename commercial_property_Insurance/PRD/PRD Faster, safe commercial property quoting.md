@@ -1,6 +1,6 @@
 # PRD and decision tracker: faster, safe commercial property quoting
 
-Avneet Singh · Case 01 (practice case) · Started 30 December 2026
+Avneet Singh · Case 01 (practice case)
 
 ## 1. Overview and context
 
