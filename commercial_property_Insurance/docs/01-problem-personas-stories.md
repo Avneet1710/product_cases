@@ -14,43 +14,28 @@ Goal: Evaluate applications accurately and generate quotes faster.
 #### Key attributes
 
 - Detail-oriented and analytical.
-
 - Experienced in commercial property risk evaluation.
-
 - Handles approximately 15–20 applications daily.
-
 - Comfortable with spreadsheets but struggles with inconsistent document structures.
-
 - Responsible for making or supporting underwriting recommendations.
 
 #### Daily pain areas
 
 1.  Receives applications in different formats from multiple brokers.
-
 2.  Manually extracts property details from lengthy PDFs.
-
 3.  Spends significant time matching information across claim histories, spreadsheets and photographs.
-
 4.  Repeatedly enters the same information into internal systems
-
 5.  Struggles to identify missing or contradictory information.
-
 6.  Takes several days to complete assessments and prepare quotes.
-
 7.  Feels pressure to work faster without overlooking potential risks.
 
 #### Interaction with previous technology
 
 - Uses legacy underwriting software to enter applicant and property information.
-
 - Uploads or references broker documents manually.
-
 - Uses Excel to organize historical claims and property information.
-
 - Relies on manual interpretation because the old system cannot handle different spreadsheet layouts.
-
 - Previous technology offers limited document extraction and automation.
-
 - Often switches between multiple applications to complete one assessment.
 
 #### Persona statement:
@@ -60,12 +45,12 @@ Goal: Evaluate applications accurately and generate quotes faster.
 #### User Stories
 
 | **ID** | **User story** | **Priority** |
+| :--- | :--- | :--- |
 | US-01 | As an Underwriting Analyst, I want the system to **automatically extract relevant information** from uploaded PDFs, Excel files and other documents, so that I can reduce manual data entry. | Must Have |
-| US-02                    | As an Underwriting Analyst, I want the system to recognize and **standardize information from different broker spreadsheet formats**, so that I can process applications without manually rearranging data.                                             | Must Have    |
-| US-03                    | As an Underwriting Analyst, I want to **view all application details**, **historical claims and property information** in one centralized workspace, so that I can evaluate applications without switching between multiple tools.                      | Should Have  |
-| US-04                    | As an Underwriting Analyst, I want the system to **highlight missing**, **inconsistent** or **conflicting information**, so that I can request corrections before proceeding with underwriting.                                                         | Must Have    |
-| US-05                    | As an Underwriting Analyst, I want **AI-generated underwriting recommendations** with supporting explanations, so that I can make informed decisions and prepare quotes faster.                                                                         | Should Have  |
-
+| US-02 | As an Underwriting Analyst, I want the system to recognize and **standardize information from different broker spreadsheet formats**, so that I can process applications without manually rearranging data. | Must Have |
+| US-03 | As an Underwriting Analyst, I want to **view all application details**, **historical claims and property information** in one centralized workspace, so that I can evaluate applications without switching between multiple tools. | Should Have |
+| US-04 | As an Underwriting Analyst, I want the system to **highlight missing**, **inconsistent** or **conflicting information**, so that I can request corrections before proceeding with underwriting. | Must Have |
+| US-05 | As an Underwriting Analyst, I want **AI-generated underwriting recommendations** with supporting explanations, so that I can make informed decisions and prepare quotes faster. | Should Have |
 
 ### Rajesh Mehta
 43 years M, ***Underwriting Manager*** (Commercial Property Underwriting), 17 YOE  
@@ -105,10 +90,11 @@ Goal:** Improve team productivity while maintaining underwriting quality and pro
 
 #### User Stories
 
-| **ID**                   | **User story**                                                                                                                                                                                                                                          | **Priority** |
-| US-06                    | As an Underwriting Manager, I want a **centralized dashboard** showing all applications and their current processing status, so that I can monitor the underwriting pipeline.                                                                           | Should Have  |
-| US-07                    | As an Underwriting Manager, I want to **track quote turnaround time** and **underwriter workload**, so that I can identify bottlenecks and distribute work efficiently.                                                                                 | Should Have  |
-| US-08                    | As an Underwriting Manager, I want to **review and monitor high-risk applications** and underwriting recommendations, so that I can ensure that risky properties are not approved without proper evaluation.                                            | Must Have    |
+| **ID** | **User story** | **Priority** |
+| :--- | :--- | :--- |
+| US-06 | As an Underwriting Manager, I want a **centralized dashboard** showing all applications and their current processing status, so that I can monitor the underwriting pipeline. | Should Have |
+| US-07 | As an Underwriting Manager, I want to **track quote turnaround time** and **underwriter workload**, so that I can identify bottlenecks and distribute work efficiently. | Should Have |
+| US-08 | As an Underwriting Manager, I want to **review and monitor high-risk applications** and underwriting recommendations, so that I can ensure that risky properties are not approved without proper evaluation. | Must Have |
 
 ### Ananya Kapoor 
 30 years F, ***Commercial Insurance Broker*** (Insurance Brokerage Firm), 6 YOE  
@@ -148,11 +134,11 @@ Goal:** Improve team productivity while maintaining underwriting quality and pro
 
 #### User Stories
 
-| **ID**                   | **User story**                                                                                                                                                                                                                                          | **Priority** |
-
-| US-09                    | As an Insurance Broker, I want to **upload insurance applications and supporting documents** in different formats, so that I don't have to restructure my files according to a fixed template.                                                          | Must Have    |
-| US-10                    | As an Insurance Broker, I want to receive notifications about **missing or incomplete application information**, so that I can provide the required details without unnecessary delays.                                                                 | Should Have  |
-| US-11                    | As an Insurance Broker, I want to **track the status of submitted insurance applications** and receive quote updates, so that I can keep my clients informed and respond to them promptly.                                                              | Could Have   |
+| **ID** | **User story** | **Priority** |
+| :--- | :--- | :--- |
+| US-09 | As an Insurance Broker, I want to **upload insurance applications and supporting documents** in different formats, so that I don't have to restructure my files according to a fixed template. | Must Have |
+| US-10 | As an Insurance Broker, I want to receive notifications about **missing or incomplete application information**, so that I can provide the required details without unnecessary delays. | Should Have |
+| US-11 | As an Insurance Broker, I want to **track the status of submitted insurance applications** and receive quote updates, so that I can keep my clients informed and respond to them promptly. | Could Have |
 
 ### Vikram Singh 
 38 years M, ***Property Risk Analyst*** (Risk Assessment and Loss Prevention), 11 YOE *  
@@ -190,11 +176,11 @@ Goal:** Improve team productivity while maintaining underwriting quality and pro
 
 "I need a reliable way to identify property hazards and connect building conditions with historical claims so that high-risk properties are flagged before an insurance quote is issued."
 
-
 #### User Stories
 
-| **ID**                   | **User story**                                                                                                                                                                                                                                          | **Priority** |
-| US-12                    | As a Risk Analyst, I want the system to **capture and consolidate structured COPE (Construction, Occupancy, Protection and Exposure)** information for insured properties, so that I can evaluate property characteristics and support risk assessment. | Should Have  |
-| US-13                    | As a Risk Analyst, I want to view **historical claims alongside current property information**, so that I can identify recurring risk patterns and potential loss exposure.                                                                             | Must Have    |
-| US-14                    | As a Risk Analyst, I want the system to **incorporate relevant catastrophe model outputs into property risk assessment** **and present explainable risk scores**, so that I can prioritize properties requiring further investigation.                  | Could Have   |
-| US-15                    | As a Risk Analyst, I want to flag **high-risk properties** and **share my assessment with underwriters**, so that potentially unprofitable properties receive additional review before quotation.                                                       | Must Have    |
+| **ID** | **User story** | **Priority** |
+| :--- | :--- | :--- |
+| US-12 | As a Risk Analyst, I want the system to **capture and consolidate structured COPE (Construction, Occupancy, Protection and Exposure)** information for insured properties, so that I can evaluate property characteristics and support risk assessment. | Should Have |
+| US-13 | As a Risk Analyst, I want to view **historical claims alongside current property information**, so that I can identify recurring risk patterns and potential loss exposure. | Must Have |
+| US-14 | As a Risk Analyst, I want the system to **incorporate relevant catastrophe model outputs into property risk assessment and present explainable risk scores**, so that I can prioritize properties requiring further investigation. | Could Have |
+| US-15 | As a Risk Analyst, I want to flag **high-risk properties** and **share my assessment with underwriters**, so that potentially unprofitable properties receive additional review before quotation. | Must Have |
