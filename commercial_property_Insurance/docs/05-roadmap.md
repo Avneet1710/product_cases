@@ -99,7 +99,7 @@ gantt
     US-06 Management dashboard              :s4a, 2027-05-10, 4w
     US-11 Broker application tracking       :s4b, 2027-05-24, 2w
     US-14 CAT model integration             :s4c, 2027-05-10, 6w
-    Final testing and deployment 
+    Final testing and deployment
 ```
 
 **Legend:** Stage 1 = green; Stage 2 = blue; Stage 3 = orange; Stage 4 = purple. Discovery and architecture are shown in neutral grey.
