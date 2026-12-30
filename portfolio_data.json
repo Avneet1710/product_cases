@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-12-30",
+  "site": {
+    "name": "Avneet Singh",
+    "url": "https://avneet1710.github.io/product_cases/",
+    "repository": "https://github.com/Avneet1710/product_cases",
+    "positioning": "Turning complex business needs into scalable AI products.",
+    "supporting_statement": "Bridging ambiguity, business value, and technical reality."
+  },
+  "product_cases": [
+    {
+      "id": "quoteops",
+      "title": "QuoteOps — Commercial Property Insurance",
+      "category": "Commercial Insurance · AI-enabled workflow",
+      "description": "An AI-enabled underwriting workflow concept to help commercial property teams standardise broker submissions, extract property information with source traceability, surface referral cases and support faster quote turnaround while keeping underwriting decisions with people.",
+      "problem": "Slow, inconsistent submission review.",
+      "product_focus": "Document intelligence and human review workflow.",
+      "case_study_url": "https://avneet1710.github.io/product_cases/quoteops.html",
+      "prototype_urls": [
+        "https://quoteops.streamlit.app/"
+      ],
+      "github_urls": [
+        "https://github.com/Avneet1710/product_cases/tree/main/commercial_property_Insurance",
+        "https://github.com/Avneet1710/product_cases/tree/main/commercial_property_Insurance/streamlit_app"
+      ],
+      "scope_note": "Concept prototype using synthetic examples; not a production insurance system."
+    }
+  ],
+  "ai_projects": [
+    {
+      "id": "uda-hub",
+      "title": "UDA-Hub",
+      "category": "Multi-agent customer support",
+      "technologies": [
+        "LangGraph",
+        "RAG",
+        "Persistent memory"
+      ],
+      "description": "A multi-agent customer support system using a supervisor pattern to route work across classification, resolution and escalation agents. Includes retrieval-augmented knowledge, account lookup tools, persistent memory and structured logging.",
+      "github_url": "https://github.com/Avneet1710/Autonomous-Knowledge-Agent",
+      "case_study_url": null,
+      "prototype_urls": [],
+      "documents": [
+        {
+          "title": "Concepts and documentation",
+          "url": "https://github.com/Avneet1710/Autonomous-Knowledge-Agent/blob/main/DOCUMENT.md"
+        }
+      ],
+      "content_status": "Overview published; dedicated case study and demo link pending."
+    },
+    {
+      "id": "munder-difflin",
+      "title": "Munder Difflin",
+      "category": "Sales and operations agents",
+      "technologies": [
+        "smolagents",
+        "Multi-agent orchestration"
+      ],
+      "description": "A multi-agent operating concept for a paper company, coordinating sales, inventory and quoting tasks through an orchestrator and specialised worker agents.",
+      "github_url": "https://github.com/Avneet1710/Sales-AgenticAI",
+      "case_study_url": null,
+      "prototype_urls": [],
+      "documents": [
+        {
+          "title": "Final project report",
+          "url": "https://github.com/Avneet1710/Sales-AgenticAI/blob/main/final_report.md"
+        }
+      ],
+      "content_status": "Overview published; dedicated case study and demo link pending."
+    },
+    {
+      "id": "document-assistant",
+      "title": "Document Assistant",
+      "category": "Document intelligence",
+      "technologies": [
+        "LangChain",
+        "LangGraph"
+      ],
+      "description": "A conversational assistant for working with financial and healthcare documents, supporting question answering, summarisation and calculations while classifying user intent and retaining session context.",
+      "github_url": "https://github.com/Avneet1710/Report-building-Agent",
+      "case_study_url": null,
+      "prototype_urls": [],
+      "documents": [],
+      "content_status": "Overview published; dedicated case study, supporting documentation and demo link pending."
+    },
+    {
+      "id": "agentsville-trip-planner",
+      "title": "AgentsVilleTripPlanner",
+      "category": "Agentic trip planning",
+      "technologies": [],
+      "description": "An agentic AI trip-planning project. The repository is linked; the detailed project description is pending confirmation.",
+      "github_url": "https://github.com/Avneet1710/AgentsVilleTripPlanner-AgenticAI",
+      "case_study_url": null,
+      "prototype_urls": [],
+      "documents": [],
+      "content_status": "Repository linked; detailed overview, case study and prototype link pending."
+    }
+  ],
+  "linkedin_profile_url": "https://www.linkedin.com/in/avneet-singh-s17/",
+  "linkedin_posts": [
+    {
+      "id": "linkedin-01",
+      "url": "https://lnkd.in/p/g_UX-Fas",
+      "title": null,
+      "date": null,
+      "excerpt": null,
+      "review_status": "URL supplied; post content not yet verified."
+    },
+    {
+      "id": "linkedin-02",
+      "url": "https://lnkd.in/p/grQgphaM",
+      "title": null,
+      "date": null,
+      "excerpt": null,
+      "review_status": "URL supplied; post content not yet verified."
+    },
+    {
+      "id": "linkedin-03",
+      "url": "https://lnkd.in/p/gwuPr2D5",
+      "title": null,
+      "date": null,
+      "excerpt": null,
+      "review_status": "URL supplied; post content not yet verified."
+    },
+    {
+      "id": "linkedin-04",
+      "url": "https://lnkd.in/p/ghdi8dRd",
+      "title": null,
+      "date": null,
+      "excerpt": null,
+      "review_status": "URL supplied; post content not yet verified."
+    },
+    {
+      "id": "linkedin-05",
+      "url": "https://lnkd.in/p/gxVqEdE2",
+      "title": null,
+      "date": null,
+      "excerpt": null,
+      "review_status": "URL supplied; post content not yet verified."
+    },
+    {
+      "id": "linkedin-06",
+      "url": "https://lnkd.in/p/gAkp_AtA",
+      "title": null,
+      "date": null,
+      "excerpt": null,
+      "review_status": "URL supplied; post content not yet verified."
+    }
+  ],
+  "ai_guides": [],
+  "my_journey": {
+    "section_title": "My Journey",
+    "source_url": "https://lnkd.in/p/gCyKdCZy",
+    "placement": "Dedicated portfolio section, separate from LinkedIn Posts.",
+    "source_content_status": "Personal story link supplied; content could not be verified from the short URL.",
+    "published_narrative": null,
+    "known_profile_facts": {
+      "education": "IIM Ahmedabad alumnus",
+      "professional_experience": [
+        "Accenture",
+        "UnitedHealth Group"
+      ],
+      "current_focus": [
+        "AI product strategy",
+        "Agentic systems",
+        "Responsible enterprise AI"
+      ]
+    },
+    "editorial_note": "Complete the personal narrative from the original story text; do not infer specific milestones."
+  }
+}
