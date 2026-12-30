@@ -136,17 +136,25 @@ with st.sidebar:
 if page == "Manager dashboard":
     st.subheader("Manager dashboard")
     total = len(records)
-    quoted = [r for r in records if r["status"]=="Quoted"]
-    safe24 = [r for r in quoted if age_hours(r)<=24 and r["risk"]!="Referral"]
+    eligible = [r for r in records if r.get("eligible_for_quote", True)]
+    quoted = [r for r in eligible if r.get("quote_issued_at")]
+    def quote_elapsed_hours(item):
+        try:
+            start = datetime.fromisoformat(item["received"])
+            end = datetime.fromisoformat(item["quote_issued_at"])
+            return max(0, (end-start).total_seconds()/3600)
+        except Exception:
+            return None
+    safe24 = [r for r in quoted if (quote_elapsed_hours(r) is not None and quote_elapsed_hours(r)<=24 and (r.get("risk")!="Referral" or r.get("referral_review")=="Approved"))]
     referral = sum(r["risk"]=="Referral" for r in records)
-    safe_rate = len(safe24)/total*100 if total else 0
+    safe_rate = len(safe24)/len(eligible)*100 if eligible else 0
     mean_age = sum(age_hours(r) for r in records)/total if total else 0
     a,b,c,d = st.columns(4)
     a.metric("Applications",total)
     b.metric("Safe 24-hour quote rate",f"{safe_rate:.0f}%","Planning target ≥80%")
     c.metric("Mandatory referrals",referral)
-    d.metric("Average elapsed time",f"{mean_age:.1f}h")
-    st.caption("Demo KPI only: production must define eligible applications and quote-clock start/end events. Seeded sample records are not actual performance.")
+    d.metric("Average queue age",f"{mean_age:.1f}h")
+    st.caption("Demo KPI: denominator is all records marked eligible; elapsed time runs from received_at to quote_issued_at. Production must ratify eligibility, clock rules and risk-control criteria. Seeded records are not actual performance.")
     left,right = st.columns([1.2,1])
     with left:
         st.markdown("#### Work in progress")
@@ -242,24 +250,61 @@ elif page == "Submission workbench":
                 st.error("Referral status set. Manager / risk approval is required.")
             else:
                 st.success("No seeded referral flags. Validate using approved underwriting rules.")
+            if rec["risk"]=="Referral":
+                st.markdown("#### Manager / risk referral review")
+                st.warning("Referral clearance is a human review gate. Clearing a referral only permits continued underwriting; it does not accept, bind or price the risk.")
+                manager_action = st.radio("Manager action",["Approve referral for continued underwriting","Return for further risk information"],key=f"manager_action_{selected}")
+                manager_reason = st.text_area("Manager / risk rationale",key=f"manager_reason_{selected}")
+                if st.button("Record manager review",key=f"manager_save_{selected}",use_container_width=True):
+                    if not manager_reason.strip():
+                        st.error("Enter the manager's rationale before recording the review.")
+                    else:
+                        if manager_action.startswith("Approve"):
+                            rec["referral_review"]="Approved"
+                            rec["status"]="Ready for review"
+                        else:
+                            rec["referral_review"]="More information required"
+                            rec["status"]="Data review"
+                        log_event(rec,"Manager referral review",manager_action+" | "+manager_reason)
+                        persist()
+                        st.success("Manager referral review recorded.")
             st.markdown("#### Underwriter decision")
             decision = st.radio("Decision",["Continue standard review","Refer to manager / risk","Return for information","Prepare quote"],key=f"decision_{selected}")
             rationale = st.text_area("Decision rationale / override evidence",key=f"reason_{selected}")
             if st.button("Save decision",type="primary",use_container_width=True):
                 if decision=="Refer to manager / risk":
                     rec["status"],rec["risk"]="Manager referral","Referral"
+                    rec["referral_review"]="Pending"
                 elif decision=="Return for information":
                     rec["status"]="Data review"
                 elif decision=="Prepare quote":
-                    if rec["risk"]=="Referral":
-                        st.error("A referred submission cannot be moved to quote preparation before manager / risk approval.")
+                    if rec["risk"]=="Referral" and rec.get("referral_review")!="Approved":
+                        st.error("Manager / risk referral clearance is required before quote preparation.")
                         st.stop()
                     rec["status"]="Ready for review"
                 else:
+                    if rec["risk"]=="Referral" and rec.get("referral_review")!="Approved":
+                        st.error("Manager / risk referral clearance is still required.")
+                        st.stop()
                     rec["status"]="Ready for review"
                 log_event(rec,"Underwriter decision",decision+" | "+rationale)
                 persist()
                 st.success("Decision recorded in the prototype audit trail.")
+            st.markdown("#### Quote issuance tracking")
+            st.caption("Record issuance only after an underwriter has produced the quote in the insurer's existing rating / policy system. QuoteOps does not calculate or bind terms.")
+            referral_cleared = rec["risk"]!="Referral" or rec.get("referral_review")=="Approved"
+            if rec.get("quote_issued_at"):
+                elapsed = quote_elapsed_hours(rec)
+                st.success(f"Quote recorded as issued · {elapsed:.1f} hours from submission" if elapsed is not None else "Quote issued timestamp recorded.")
+            elif rec["status"]=="Ready for review" and referral_cleared:
+                if st.button("Record quote issued externally",key=f"quote_issued_{selected}",use_container_width=True):
+                    rec["quote_issued_at"]=iso_now()
+                    rec["status"]="Quoted"
+                    log_event(rec,"Quote issued","Issued in external rating / policy system; timestamp recorded in QuoteOps.")
+                    persist()
+                    st.success("Quote issuance timestamp recorded.")
+            else:
+                st.caption("Quote issuance is locked until the submission is ready and any referral is cleared.")
             st.markdown("#### Audit trail")
             for event in reversed(rec.get("events",[])[-10:]):
                 st.caption(f"{event['at'][:19]} · {event['action']} · {event['detail']}")
@@ -277,7 +322,7 @@ elif page == "Document intelligence":
             st.error("Broker and named insured are required.")
         else:
             app_id = "CP-"+uuid.uuid4().hex[:6].upper()
-            rec = {"id":app_id,"broker":broker,"insured":insured,"received":iso_now(),"status":"Processing","risk":"Unassessed","occupancy":"","city":"","documents":[f.name for f in uploads],"extracted":{},"confidence":{},"sources":{},"flags":[],"claims":[],"events":[]}
+            rec = {"id":app_id,"broker":broker,"insured":insured,"received":iso_now(),"status":"Processing","risk":"Unassessed","eligible_for_quote":True,"occupancy":"","city":"","documents":[f.name for f in uploads],"extracted":{},"confidence":{},"sources":{},"flags":[],"claims":[],"events":[]}
             folder = DATA/app_id
             folder.mkdir(exist_ok=True)
             for file in uploads:
