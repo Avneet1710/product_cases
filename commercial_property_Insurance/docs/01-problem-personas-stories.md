@@ -55,9 +55,7 @@ Goal: Evaluate applications accurately and generate quotes faster.
 
 #### Persona statement:
 
-```
 "I want a system that can automatically understand different insurance documents and organize all the relevant information so I can focus on evaluating risks instead of spending hours on manual data entry."
-```
 
 #### User Stories
 
@@ -67,6 +65,7 @@ Goal: Evaluate applications accurately and generate quotes faster.
 | US-03                    | As an Underwriting Analyst, I want to **view all application details**, **historical claims and property information** in one centralized workspace, so that I can evaluate applications without switching between multiple tools.                      | Should Have  |
 | US-04                    | As an Underwriting Analyst, I want the system to **highlight missing**, **inconsistent** or **conflicting information**, so that I can request corrections before proceeding with underwriting.                                                         | Must Have    |
 | US-05                    | As an Underwriting Analyst, I want **AI-generated underwriting recommendations** with supporting explanations, so that I can make informed decisions and prepare quotes faster.                                                                         | Should Have  |
+
 
 ### Rajesh Mehta
 43 years M, ***Underwriting Manager*** (Commercial Property Underwriting), 17 YOE  
@@ -102,9 +101,7 @@ Goal:** Improve team productivity while maintaining underwriting quality and pro
 
 #### Persona statement 
 
-```
 "I need real-time visibility into my team's underwriting pipeline and reliable risk insights so we can issue competitive quotes quickly without exposing the company to unnecessary losses."
-```
 
 #### User Stories
 
@@ -147,9 +144,7 @@ Goal:** Improve team productivity while maintaining underwriting quality and pro
 
 #### Persona statement: 
 
-```
 "I want to submit client information easily, regardless of the document format, and receive timely updates and quotations so I can deliver a better experience to my clients."
-```
 
 #### User Stories
 
@@ -193,9 +188,8 @@ Goal:** Improve team productivity while maintaining underwriting quality and pro
 
 #### Persona statement:
 
-```
 "I need a reliable way to identify property hazards and connect building conditions with historical claims so that high-risk properties are flagged before an insurance quote is issued."
-```
+
 
 #### User Stories
 
