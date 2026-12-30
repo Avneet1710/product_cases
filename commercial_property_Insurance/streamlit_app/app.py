@@ -1,5 +1,6 @@
 from __future__ import annotations
 import json, re, uuid
+from io import BytesIO
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -296,12 +297,9 @@ elif page == "Document intelligence":
             folder = DATA/app_id
             files = []
             for path in folder.glob("*") if folder.exists() else []:
-                class Uploaded:
-                    def __init__(self,p):
-                        self.name=p.name
-                        self._bytes=p.read_bytes()
-                    def read(self): return self._bytes
-                files.append(Uploaded(path))
+                handle = BytesIO(path.read_bytes())
+                handle.name = path.name
+                files.append(handle)
             process_files(files,rec)
             persist()
             st.success("Baseline processing finished. Validate every value against its source in the workbench.")
