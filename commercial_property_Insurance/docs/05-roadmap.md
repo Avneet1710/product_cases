@@ -56,53 +56,85 @@
 
 **Exit outcome:** Managers and brokers have better workflow visibility, and CAT model outputs can be incorporated where vendor access, licensing, data readiness, and model governance allow.
 
+## 2. Detailed provisional Gantt chart
 
 The following chart maps the 15 user stories and supporting engineering activities across 24 weeks.
 
-Each block represents an active 2-week sprint. Overlapping stages indicate parallel workstreams.
+Each column represents an active two-week sprint. Overlapping stages indicate parallel workstreams.
 
-**Timeline:** 24 weeks | 12 two-week sprints  
-**Illustrative start date:** 4 January 2027
+### Legend
+🟩 Stage 1 – Absolute MVP 
+🟦 Stage 2 – Application validation and workflow 
+🟧 Stage 3 – Risk assessment enhancement 
+🟪 Stage 4 – Advanced intelligence and experience 
+⬜ Foundation activities
 
-```mermaid
-gantt
-    title 24-week delivery roadmap (12 two-week sprints)
-    dateFormat YYYY-MM-DD
-    axisFormat %d %b
+### 24-week Gantt chart
 
-    section Foundation
-    Discovery and requirements              :foundation, 2027-01-04, 4w
-    Architecture and data assessment        :architecture, 2027-01-04, 4w
+| Workstream | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Foundation** | | | | | | | | | | | | |
+| Discovery & requirements | ⬜ | ⬜ | | | | | | | | | | |
+| Architecture & data assessment | ⬜ | ⬜ | | | | | | | | | | |
+| **Stage 1 – Absolute MVP** | | | | | | | | | | | | |
+| US-01 Document extraction | 🟩 | 🟩 | 🟩 | | | | | | | | | |
+| US-02 Format standardization | | | 🟩 | 🟩 | | | | | | | | |
+| US-13 Claims data integration | | | 🟩 | 🟩 | | | | | | | | |
+| US-08 High-risk monitoring | | | | 🟩 | | | | | | | | |
+| MVP integration & UAT | | | | 🟩 | | | | | | | | |
+| **Stage 2 – Application workflow** | | | | | | | | | | | | |
+| US-03 Centralized workspace | | | | | 🟦 | 🟦 | | | | | | |
+| US-04 Data validation | | | | | | 🟦 | 🟦 | | | | | |
+| US-09 Broker submission | | | | | | 🟦 | 🟦 | | | | | |
+| US-10 Broker notifications | | | | | | | 🟦 | | | | | |
+| Stage 2 integration & UAT | | | | | | | 🟦 | | | | | |
+| **Stage 3 – Risk enhancement** | | | | | | | | | | | | |
+| US-12 Structured COPE information | | | | | | | 🟧 | 🟧 | | | | |
+| US-05 AI recommendations | | | | | | | | 🟧 | 🟧 | | | |
+| US-07 Turnaround & workload tracking | | | | | | | | 🟧 | 🟧 | | | |
+| US-15 Risk flagging & assessment | | | | | | | | | 🟧 | 🟧 | | |
+| Stage 3 integration & UAT | | | | | | | | | | 🟧 | | |
+| **Stage 4 – Advanced experience** | | | | | | | | | | | | |
+| US-06 Management dashboard | | | | | | | | | | 🟪 | 🟪 | |
+| US-11 Broker application tracking | | | | | | | | | | | 🟪 | |
+| US-14 CAT model integration | | | | | | | | | | 🟪 | 🟪 | 🟪 |
+| Final testing & deployment | | | | | | | | | | | | 🟪 |
 
-    section Stage 1 - Absolute MVP
-    US-01 Document extraction               :s1a, 2027-01-18, 6w
-    US-02 Format standardization            :s1b, 2027-02-01, 4w
-    US-13 Claims data integration           :s1c, 2027-02-01, 4w
-    US-08 High-risk monitoring              :s1d, 2027-02-15, 4w
-    MVP integration and UAT                 :s1e, 2027-02-15, 2w
+### Sprint timeline
 
-    section Stage 2 - Application workflow
-    US-03 Centralized workspace             :s2a, 2027-03-01, 4w
-    US-04 Data validation                   :s2b, 2027-03-15, 4w
-    US-09 Broker submission                 :s2c, 2027-03-15, 4w
-    US-10 Broker notifications              :s2d, 2027-03-29, 2w
-    Stage 2 integration and UAT             :s2e, 2027-03-29, 2w
+| Sprint | Weeks | Planned focus |
+|---|---:|---|
+| Sprint 1 | 1–2 | Discovery, requirements, architecture and data assessment |
+| Sprint 2 | 3–4 | US-01 initial extraction pipeline and document handling |
+| Sprint 3 | 5–6 | US-01, US-02 and US-13 implementation |
+| Sprint 4 | 7–8 | US-08, MVP integration, UAT and release |
+| Sprint 5 | 9–10 | US-03 centralized workspace |
+| Sprint 6 | 11–12 | US-03, US-04 and US-09 |
+| Sprint 7 | 13–14 | US-04, US-09, US-10 and US-12 foundations |
+| Sprint 8 | 15–16 | US-05, US-07 and US-12 |
+| Sprint 9 | 17–18 | US-05, US-07 and US-15 |
+| Sprint 10 | 19–20 | US-15, Stage 3 integration and UAT |
+| Sprint 11 | 21–22 | US-06, US-11 and US-14 |
+| Sprint 12 | 23–24 | Final testing, deployment and handover |
 
-    section Stage 3 - Risk enhancement
-    US-12 Structured COPE information       :s3a, 2027-03-29, 4w
-    US-05 AI recommendations                 :s3b, 2027-04-12, 4w
-    US-07 Turnaround and workload tracking  :s3c, 2027-04-12, 4w
-    US-15 Risk flagging and assessment      :s3d, 2027-04-26, 4w
-    Stage 3 integration and UAT             :s3e, 2027-05-10, 2w
+### Key milestones
 
-    section Stage 4 - Advanced experience
-    US-06 Management dashboard              :s4a, 2027-05-10, 4w
-    US-11 Broker application tracking       :s4b, 2027-05-24, 2w
-    US-14 CAT model integration             :s4c, 2027-05-10, 6w
-    Final testing and deployment
-```
+| Milestone | Target |
+|---|---|
+| Discovery and architecture complete | End of Sprint 2 |
+| MVP release | End of Sprint 4 |
+| Application workflow release | End of Sprint 7 |
+| Risk enhancement release | End of Sprint 10 |
+| Final product release | End of Sprint 12 |
 
-**Legend:** Stage 1 = green; Stage 2 = blue; Stage 3 = orange; Stage 4 = purple. Discovery and architecture are shown in neutral grey.
+### Planning assumptions
+
+- The roadmap uses a provisional 24-week delivery window.
+- Each sprint represents two weeks.
+- Stages intentionally overlap to support parallel development.
+- MVP high-risk monitoring uses existing approved underwriting rules and referral thresholds.
+- CAT model integration depends on provider access, licensing, input-data readiness and model governance.
+- The timeline is provisional and should be refined after technical discovery and engineering estimation.
 
 **Schedule note:** Stages intentionally overlap so the next workstream can begin while the previous stage completes integration, UAT, and release activities. The chart is a planning view, not a confirmed engineering estimate. US-14 remains conditional on CAT model provider access, licensing, input-data readiness, and model governance.
 
