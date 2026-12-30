@@ -31,12 +31,10 @@ A faster process is not successful if it creates material extraction errors, mis
 **Definition:** The percentage of eligible, complete applications that receive a quote within 24 hours and satisfy defined underwriting quality and risk-control requirements.
 
 $$
-\[
 \text{Safe 24-Hour Quote Rate} =
 \frac{\text{Eligible applications quoted within 24 hours and passing risk controls}}
 {\text{Total eligible applications}}
 \times 100
-\]
 $$
 
 An application should be considered eligible only after the agreed minimum submission requirements are met. The eligibility definition must be consistent and must not be changed to exclude difficult cases simply because the system cannot process them.
