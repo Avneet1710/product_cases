@@ -15,6 +15,7 @@ section{padding:68px 0}.section-head{display:flex;justify-content:space-between;
 .case{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px;box-shadow:0 12px 35px rgba(20,27,38,.045)}.case+.case{margin-top:18px}.tag{display:inline-block;color:#80672b;background:#f4f0e5;border:1px solid #e8dfc8;padding:4px 10px;border-radius:2px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.case h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:27px;letter-spacing:-.025em;margin:13px 0 8px}.case p{color:#596474;max-width:850px;margin:0}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:23px}.fact{padding:14px 15px;background:#faf9f6;border-left:2px solid var(--gold)}.fact strong{display:block;color:#7d6a3c;font-size:10px;text-transform:uppercase;letter-spacing:.1em}.fact span{display:block;font-weight:650;font-size:13px;margin-top:5px}.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:23px}.links a,.text-link{color:#80672b;font-weight:750;text-decoration:none;font-size:13px}.links a:hover,.text-link:hover{text-decoration:underline}
 .project-grid,.post-grid,.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;min-height:300px;box-shadow:0 10px 28px rgba(20,27,38,.035)}.project h3,.post h3,.guide h3{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:500;line-height:1.2;margin:13px 0 8px}.project p,.post p,.guide p{color:#596474;margin:0;font-size:14px}.project-insights{margin-top:18px;padding:14px 15px;background:#faf9f6;border-left:2px solid var(--gold)}.project-insights strong{display:block;color:#80672b;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.project-insights ul{margin:8px 0 0;padding-left:18px;color:#596474;font-size:13px;line-height:1.55}.project-insights li+li{margin-top:5px}.project-insights p{margin-top:7px;font-size:13px}.project .links{margin-top:auto;padding-top:20px}.meta{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8c7745;font-weight:800}.pending{color:#7b8490;font-size:12px;font-style:italic}
 .band{background:#ebe9e2}.post,.guide{background:rgba(255,255,255,.78);border:1px solid #dedbd2;padding:20px;border-radius:6px}.post h3,.guide h3{font-size:20px;margin:7px 0}.post .links,.guide .links{margin-top:13px}.profile-line{color:var(--muted);font-size:14px;margin:0 0 20px}
+.guide-status{grid-column:1/-1;color:#596474;font-size:14px;margin:0;padding:8px 0}.guide-repository-link{grid-column:1/-1;display:inline-block}.guide .links{margin-top:18px}
 .journey-story{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(22px,4vw,42px);box-shadow:0 12px 35px rgba(20,27,38,.035)}.story-columns{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(220px,.75fr);gap:48px;align-items:start}.story-main p{color:#596474;margin:0 0 18px}.story-main .story-lead{font:21px/1.55 Georgia,"Times New Roman",serif;color:#303a48}.story-main h3{font:500 25px/1.2 Georgia,"Times New Roman",serif;margin:30px 0 12px}.story-main .story-close{font-weight:650;color:#303a48;padding-top:12px;border-top:1px solid var(--line)}.story-aside{display:grid;gap:12px;position:sticky;top:100px}.journey-card{background:#faf9f6;border:1px solid #e8e4da;padding:16px}.journey-card strong{display:block;font-size:14px;line-height:1.4;margin-top:6px}.journey-card p{font-size:12px;color:#687281;margin:7px 0 0}
 .credentials{display:grid;gap:12px;margin-top:20px}.credential{background:rgba(255,255,255,.72);border:1px solid #dedbd2;padding:14px 17px}.credential strong{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#92783b}.credential span{display:block;margin-top:4px;font-weight:650}
 footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:var(--gold2);text-decoration:none}
@@ -53,17 +54,7 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
 <article class="post linkedin-embed"><div class="meta">LinkedIn post 06</div><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7046540770689847296" height="504" width="504" frameborder="0" allowfullscreen="" title="LinkedIn post 06" loading="lazy"></iframe></article>
 </div></div></section>
 
-<section id="guides" class="band"><div class="wrap"><div class="section-head"><div><div class="kicker">Resources</div><h2>AI guides and resources</h2></div><p>Practical guides on AI engineering, machine learning and the systems around them. Open a guide to read it or download a copy.</p></div><div class="guide-grid"><article class="guide"><div class="meta">AI guide 01</div><h3>AI Infrastructure and Cost Optimisation</h3><p>Practical guide to AI infrastructure choices and cost management.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/AI%20Infrastructure%20and%20Cost%20Optimisation.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/AI%20Infrastructure%20and%20Cost%20Optimisation.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 02</div><h3>AI Observability and Monitoring</h3><p>Monitoring AI systems in production and understanding how they behave.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/AI%20Observability%20and%20Monitoring.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/AI%20Observability%20and%20Monitoring.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 03</div><h3>AI Safety and Guardrails</h3><p>Safety checks and guardrails for building more reliable AI systems.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/AI%20Safety%20and%20Guardrails.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/AI%20Safety%20and%20Guardrails.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 04</div><h3>Agent and Harness Engineering</h3><p>How agent workflows and their supporting harnesses are designed.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Agent%20and%20Harness%20Engineering.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Agent%20and%20Harness%20Engineering.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 05</div><h3>Context Engineering and RAG</h3><p>Working with context, retrieval and knowledge sources in LLM applications.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Context%20Engineering%20and%20RAG.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Context%20Engineering%20and%20RAG.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 06</div><h3>Databricks and PySpark</h3><p>Working with data engineering and distributed processing.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Databricks%20and%20PySpark.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Databricks%20and%20PySpark.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 07</div><h3>Fine-Tuning and Model Training</h3><p>Approaches to adapting and training machine learning models.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Fine-Tuning%20and%20Model%20Training.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Fine-Tuning%20and%20Model%20Training.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 08</div><h3>Geospatial Indexing and H3</h3><p>Spatial indexing concepts and the H3 geospatial grid.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Geospatial%20Indexing%20and%20H3.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Geospatial%20Indexing%20and%20H3.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 09</div><h3>Inference Engineering</h3><p>Serving models and designing efficient inference workflows.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Inference%20Engineering.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Inference%20Engineering.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 10</div><h3>LLM Evaluation</h3><p>Methods for testing and evaluating large language model applications.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/LLM%20Evaluation.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/LLM%20Evaluation.pdf" download>Download PDF ↓</a></div></article>
-<article class="guide"><div class="meta">AI guide 11</div><h3>Tree-Based Models</h3><p>An introduction to tree-based machine learning approaches.</p><div class="links"><a href="https://github.com/Avneet1710/AI-Guides/blob/main/Tree-Based%20Models.pdf" target="_blank" rel="noreferrer">Read PDF ↗</a><a href="https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Tree-Based%20Models.pdf" download>Download PDF ↓</a></div></article></div></div></section>
+<section id="guides" class="band"><div class="wrap"><div class="section-head"><div><div class="kicker">Resources</div><h2>AI guides and resources</h2></div><p id="guide-summary">Loading PDF guides from the repository...</p></div><div class="guide-grid" id="guide-grid" aria-live="polite" aria-busy="true"><p class="guide-status">Loading guides...</p></div></div></section>
 
 <section id="journey"><div class="wrap"><div class="section-head"><div><div class="kicker">About me</div><h2>My Journey</h2></div><p>My work has grown out of an early interest in business, economics and technology.</p></div>
 <div class="journey-story">
@@ -92,4 +83,116 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
 </div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 Avneet Singh · AI Product Portfolio</span><span><a href="https://www.linkedin.com/in/avneet-singh-s17/" target="_blank" rel="noreferrer">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Avneet1710" target="_blank" rel="noreferrer">GitHub ↗</a></span></div></footer>
+
+<script>
+(async function loadAiGuides() {
+  const owner = "Avneet1710";
+  const repository = "AI-Guides";
+  const branch = "main";
+  const repositoryUrl = "https://github.com/" + owner + "/" + repository;
+  const apiUrl = "https://api.github.com/repos/" + owner + "/" + repository + "/git/trees/" + branch + "?recursive=1";
+  const grid = document.getElementById("guide-grid");
+  const summary = document.getElementById("guide-summary");
+
+  if (!grid || !summary) return;
+
+  function addMessage(message, includeRepositoryLink) {
+    grid.replaceChildren();
+    const paragraph = document.createElement("p");
+    paragraph.className = "guide-status";
+    paragraph.textContent = message;
+    grid.appendChild(paragraph);
+
+    if (includeRepositoryLink) {
+      const link = document.createElement("a");
+      link.className = "text-link guide-repository-link";
+      link.href = repositoryUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "Open the AI Guides repository";
+      grid.appendChild(link);
+    }
+  }
+
+  try {
+    const response = await fetch(apiUrl, {
+      headers: { "Accept": "application/vnd.github+json" },
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("GitHub returned " + response.status);
+    }
+
+    const result = await response.json();
+    if (!Array.isArray(result.tree) || result.truncated) {
+      throw new Error("The repository file list could not be read completely.");
+    }
+
+    const pdfFiles = result.tree
+      .filter(function (item) {
+        return item.type === "blob" && /\\.pdf$/i.test(item.path);
+      })
+      .sort(function (a, b) {
+        return a.path.localeCompare(b.path, undefined, { sensitivity: "base" });
+      });
+
+    grid.replaceChildren();
+    grid.setAttribute("aria-busy", "false");
+
+    if (pdfFiles.length === 0) {
+      summary.textContent = "No PDF guides are available at the moment.";
+      addMessage("Add a PDF file to the AI-Guides repository and it will appear here automatically.", true);
+      return;
+    }
+
+    summary.textContent = pdfFiles.length + (pdfFiles.length === 1 ? " PDF guide" : " PDF guides") +
+      " in the library. This list updates from the repository whenever the page loads.";
+
+    pdfFiles.forEach(function (file) {
+      const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
+      const viewUrl = "https://github.com/" + owner + "/" + repository + "/blob/" + branch + "/" + encodedPath;
+      const downloadUrl = "https://github.com/" + owner + "/" + repository + "/raw/refs/heads/" + branch + "/" + encodedPath;
+      const fileName = file.path.split("/").pop();
+      const title = fileName.replace(/\\.pdf$/i, "").replace(/[_-]+/g, " ").replace(/\\s+/g, " ").trim();
+      const folder = file.path.includes("/") ? file.path.slice(0, file.path.lastIndexOf("/")) : "";
+
+      const card = document.createElement("article");
+      card.className = "guide";
+
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      meta.textContent = folder ? folder.replace(/[_-]+/g, " ") : "PDF guide";
+
+      const heading = document.createElement("h3");
+      heading.textContent = title;
+
+      const description = document.createElement("p");
+      description.textContent = "PDF document · " + (file.size ? (file.size / (1024 * 1024)).toFixed(1) + " MB" : "Available to read");
+
+      const links = document.createElement("div");
+      links.className = "links";
+
+      const viewLink = document.createElement("a");
+      viewLink.href = viewUrl;
+      viewLink.target = "_blank";
+      viewLink.rel = "noopener noreferrer";
+      viewLink.textContent = "Read PDF ↗";
+
+      const downloadLink = document.createElement("a");
+      downloadLink.href = downloadUrl;
+      downloadLink.setAttribute("download", fileName);
+      downloadLink.textContent = "Download PDF ↓";
+
+      links.append(viewLink, downloadLink);
+      card.append(meta, heading, description, links);
+      grid.appendChild(card);
+    });
+  } catch (error) {
+    grid.setAttribute("aria-busy", "false");
+    summary.textContent = "The guide list could not be loaded right now.";
+    addMessage("The portfolio could not reach GitHub to load the latest PDF list. Please try again or open the repository directly.", true);
+  }
+})();
+</script>
 </body></html>
