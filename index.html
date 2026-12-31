@@ -90,13 +90,13 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
   const repository = "AI-Guides";
   const branch = "main";
   const repositoryUrl = "https://github.com/" + owner + "/" + repository;
-  const apiUrl = "https://api.github.com/repos/" + owner + "/" + repository + "/git/trees/" + branch + "?recursive=1";
+  const contentsApi = "https://api.github.com/repos/" + owner + "/" + repository + "/contents";
   const grid = document.getElementById("guide-grid");
   const summary = document.getElementById("guide-summary");
 
   if (!grid || !summary) return;
 
-  function addMessage(message, includeRepositoryLink) {
+  function showMessage(message, includeRepositoryLink) {
     grid.replaceChildren();
     const paragraph = document.createElement("p");
     paragraph.className = "guide-status";
@@ -114,47 +114,63 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
     }
   }
 
-  try {
-    const response = await fetch(apiUrl, {
+  async function getDirectoryContents(path) {
+    const encodedPath = path ? "/" + path.split("/").map(encodeURIComponent).join("/") : "";
+    const response = await fetch(contentsApi + encodedPath + "?ref=" + encodeURIComponent(branch), {
       headers: { "Accept": "application/vnd.github+json" },
       cache: "no-store"
     });
 
     if (!response.ok) {
-      throw new Error("GitHub returned " + response.status);
+      throw new Error("GitHub file listing returned HTTP " + response.status);
     }
 
-    const result = await response.json();
-    if (!Array.isArray(result.tree) || result.truncated) {
-      throw new Error("The repository file list could not be read completely.");
+    const entries = await response.json();
+    if (!Array.isArray(entries)) {
+      throw new Error("GitHub returned an unexpected file-list response.");
     }
+    return entries;
+  }
 
-    const pdfFiles = result.tree
-      .filter(function (item) {
-        return item.type === "blob" && /\.pdf$/i.test(item.path);
-      })
-      .sort(function (a, b) {
-        return a.path.localeCompare(b.path, undefined, { sensitivity: "base" });
-      });
+  async function collectPdfFiles(path) {
+    const entries = await getDirectoryContents(path || "");
+    const files = [];
+
+    for (const entry of entries) {
+      if (entry.type === "file" && typeof entry.name === "string" && entry.name.toLowerCase().endsWith(".pdf")) {
+        files.push(entry);
+      } else if (entry.type === "dir") {
+        const nestedFiles = await collectPdfFiles(entry.path);
+        files.push(...nestedFiles);
+      }
+    }
+    return files;
+  }
+
+  try {
+    const pdfFiles = await collectPdfFiles("");
+    pdfFiles.sort(function (a, b) {
+      return a.path.localeCompare(b.path, undefined, { sensitivity: "base" });
+    });
 
     grid.replaceChildren();
     grid.setAttribute("aria-busy", "false");
 
     if (pdfFiles.length === 0) {
       summary.textContent = "No PDF guides are available at the moment.";
-      addMessage("Add a PDF file to the AI-Guides repository and it will appear here automatically.", true);
+      showMessage("Add a PDF file to the AI-Guides repository and it will appear here automatically.", true);
       return;
     }
 
     summary.textContent = pdfFiles.length + (pdfFiles.length === 1 ? " PDF guide" : " PDF guides") +
-      " in the library. This list updates from the repository whenever the page loads.";
+      " in the library. This list is read from the repository whenever the page loads.";
 
-    pdfFiles.forEach(function (file) {
-      const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
-      const viewUrl = "https://raw.githubusercontent.com/" + owner + "/" + repository + "/" + branch + "/" + encodedPath;
-      const downloadUrl = "https://github.com/" + owner + "/" + repository + "/raw/refs/heads/" + branch + "/" + encodedPath;
-      const fileName = file.path.split("/").pop();
+    pdfFiles.forEach(function (file, index) {
+      const fileName = file.name;
       const title = fileName.replace(/\.pdf$/i, "").replace(/[_-]+/g, " ").replace(/\s+/g, " ").trim();
+      const viewUrl = file.download_url;
+      const downloadUrl = "https://github.com/" + owner + "/" + repository + "/raw/refs/heads/" +
+        file.path.split("/").map(encodeURIComponent).join("/") + "?download=1";
       const folder = file.path.includes("/") ? file.path.slice(0, file.path.lastIndexOf("/")) : "";
 
       const card = document.createElement("article");
@@ -162,13 +178,14 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
 
       const meta = document.createElement("div");
       meta.className = "meta";
-      meta.textContent = folder ? folder.replace(/[_-]+/g, " ") : "PDF guide";
+      meta.textContent = folder ? folder.replace(/[_-]+/g, " ") : "AI guide " + String(index + 1).padStart(2, "0");
 
       const heading = document.createElement("h3");
       heading.textContent = title;
 
       const description = document.createElement("p");
-      description.textContent = "PDF document · " + (file.size ? (file.size / (1024 * 1024)).toFixed(1) + " MB" : "Available to read");
+      description.textContent = "PDF document" +
+        (file.size ? " · " + (file.size / (1024 * 1024)).toFixed(1) + " MB" : "");
 
       const links = document.createElement("div");
       links.className = "links";
@@ -181,7 +198,6 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
 
       const downloadLink = document.createElement("a");
       downloadLink.href = downloadUrl;
-      downloadLink.setAttribute("download", fileName);
       downloadLink.textContent = "Download PDF ↓";
 
       links.append(viewLink, downloadLink);
@@ -191,7 +207,8 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
   } catch (error) {
     grid.setAttribute("aria-busy", "false");
     summary.textContent = "The guide list could not be loaded right now.";
-    addMessage("The portfolio could not reach GitHub to load the latest PDF list. Please try again or open the repository directly.", true);
+    showMessage("GitHub did not return the guide list. Refresh the page and try again, or open the repository directly.", true);
+    console.error("Could not load AI guide PDFs:", error);
   }
 })();
 </script>
