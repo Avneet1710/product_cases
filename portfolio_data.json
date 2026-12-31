@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "site": {
     "name": "Avneet Singh",
     "url": "https://avneet1710.github.io/product_cases/",
@@ -153,99 +153,120 @@
       "id": "ai-guide-01",
       "title": "AI Infrastructure and Cost Optimisation",
       "file_name": "AI Infrastructure and Cost Optimisation.pdf",
-      "description": "Practical guide to AI infrastructure choices and cost management.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/AI%20Infrastructure%20and%20Cost%20Optimisation.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/AI%20Infrastructure%20and%20Cost%20Optimisation.pdf",
+      "description": "Explore infrastructure choices and the trade-offs that affect the cost and scale of AI systems.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/AI%20Infrastructure%20and%20Cost%20Optimisation.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-02",
       "title": "AI Observability and Monitoring",
       "file_name": "AI Observability and Monitoring.pdf",
-      "description": "Monitoring AI systems in production and understanding how they behave.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/AI%20Observability%20and%20Monitoring.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/AI%20Observability%20and%20Monitoring.pdf",
+      "description": "An introduction to monitoring AI applications and understanding their behaviour in operation.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/AI%20Observability%20and%20Monitoring.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-03",
       "title": "AI Safety and Guardrails",
       "file_name": "AI Safety and Guardrails.pdf",
-      "description": "Safety checks and guardrails for building more reliable AI systems.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/AI%20Safety%20and%20Guardrails.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/AI%20Safety%20and%20Guardrails.pdf",
+      "description": "Explore safeguards that help keep AI systems reliable and within intended boundaries.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/AI%20Safety%20and%20Guardrails.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-04",
       "title": "Agent and Harness Engineering",
       "file_name": "Agent and Harness Engineering.pdf",
-      "description": "How agent workflows and their supporting harnesses are designed.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Agent%20and%20Harness%20Engineering.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Agent%20and%20Harness%20Engineering.pdf",
+      "description": "An overview of the tools, controls and testing practices that support the development of AI agents.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Agent%20and%20Harness%20Engineering.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-05",
-      "title": "Context Engineering and RAG",
-      "file_name": "Context Engineering and RAG.pdf",
-      "description": "Working with context, retrieval and knowledge sources in LLM applications.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Context%20Engineering%20and%20RAG.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Context%20Engineering%20and%20RAG.pdf",
+      "title": "Agentic AI Frameworks",
+      "file_name": "Agentic AI Frameworks.pdf",
+      "description": "Explore frameworks used to build agents, connect tools and coordinate multi-step tasks.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Agentic%20AI%20Frameworks.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-06",
-      "title": "Databricks and PySpark",
-      "file_name": "Databricks and PySpark.pdf",
-      "description": "Working with data engineering and distributed processing.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Databricks%20and%20PySpark.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Databricks%20and%20PySpark.pdf",
+      "title": "Agentic AI vs. AI Workflows",
+      "file_name": "Agentic AI vs. AI Workflows.pdf",
+      "description": "Compare autonomous agent systems with predefined workflows and understand where each approach fits.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Agentic%20AI%20vs.%20AI%20Workflows.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-07",
-      "title": "Fine-Tuning and Model Training",
-      "file_name": "Fine-Tuning and Model Training.pdf",
-      "description": "Approaches to adapting and training machine learning models.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Fine-Tuning%20and%20Model%20Training.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Fine-Tuning%20and%20Model%20Training.pdf",
+      "title": "Cloud Environments and Agentic AI Frameworks",
+      "file_name": "Cloud Environments and Agentic AI Frameworks.pdf",
+      "description": "Understand how cloud environments support the development and operation of agentic AI applications.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Cloud%20Environments%20and%20Agentic%20AI%20Frameworks.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-08",
-      "title": "Geospatial Indexing and H3",
-      "file_name": "Geospatial Indexing and H3.pdf",
-      "description": "Spatial indexing concepts and the H3 geospatial grid.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Geospatial%20Indexing%20and%20H3.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Geospatial%20Indexing%20and%20H3.pdf",
+      "title": "Context Engineering and RAG",
+      "file_name": "Context Engineering and RAG.pdf",
+      "description": "Explore how context design and retrieval help language models use relevant information.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Context%20Engineering%20and%20RAG.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-09",
-      "title": "Inference Engineering",
-      "file_name": "Inference Engineering.pdf",
-      "description": "Serving models and designing efficient inference workflows.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Inference%20Engineering.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Inference%20Engineering.pdf",
+      "title": "Databricks and PySpark",
+      "file_name": "Databricks and PySpark.pdf",
+      "description": "An introduction to using Databricks and PySpark for data engineering and distributed processing.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Databricks%20and%20PySpark.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-10",
-      "title": "LLM Evaluation",
-      "file_name": "LLM Evaluation.pdf",
-      "description": "Methods for testing and evaluating large language model applications.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/LLM%20Evaluation.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/LLM%20Evaluation.pdf",
+      "title": "Fine-Tuning and Model Training",
+      "file_name": "Fine-Tuning and Model Training.pdf",
+      "description": "Explore model training and fine-tuning approaches for adapting models to particular tasks.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Fine-Tuning%20and%20Model%20Training.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     },
     {
       "id": "ai-guide-11",
+      "title": "Geospatial Indexing and H3",
+      "file_name": "Geospatial Indexing and H3.pdf",
+      "description": "Learn how the H3 hexagonal grid can be used to index locations and work with geospatial data.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Geospatial%20Indexing%20and%20H3.pdf",
+      "repository_url": "https://github.com/Avneet1710/AI-Guides"
+    },
+    {
+      "id": "ai-guide-12",
+      "title": "Inference Engineering",
+      "file_name": "Inference Engineering.pdf",
+      "description": "An overview of model serving, inference workloads and ways to improve runtime efficiency.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Inference%20Engineering.pdf",
+      "repository_url": "https://github.com/Avneet1710/AI-Guides"
+    },
+    {
+      "id": "ai-guide-13",
+      "title": "LLM Evaluation",
+      "file_name": "LLM Evaluation.pdf",
+      "description": "Explore ways to assess the quality, reliability and performance of large language model applications.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/LLM%20Evaluation.pdf",
+      "repository_url": "https://github.com/Avneet1710/AI-Guides"
+    },
+    {
+      "id": "ai-guide-14",
+      "title": "The Lang Ecosystem",
+      "file_name": "The Lang Ecosystem.pdf",
+      "description": "Get an overview of the Lang tools and building blocks used to develop language model applications.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/The%20Lang%20Ecosystem.pdf",
+      "repository_url": "https://github.com/Avneet1710/AI-Guides"
+    },
+    {
+      "id": "ai-guide-15",
       "title": "Tree-Based Models",
       "file_name": "Tree-Based Models.pdf",
-      "description": "An introduction to tree-based machine learning approaches.",
-      "view_url": "https://github.com/Avneet1710/AI-Guides/blob/main/Tree-Based%20Models.pdf",
-      "download_url": "https://github.com/Avneet1710/AI-Guides/raw/refs/heads/main/Tree-Based%20Models.pdf",
+      "description": "An introduction to tree-based machine learning methods for structured data and prediction.",
+      "view_url": "https://raw.githubusercontent.com/Avneet1710/AI-Guides/main/Tree-Based%20Models.pdf",
       "repository_url": "https://github.com/Avneet1710/AI-Guides"
     }
   ],
@@ -279,5 +300,11 @@
       ]
     },
     "editorial_note": "Complete the personal narrative from the original story text; do not infer specific milestones."
+  },
+  "ai_guides_source": {
+    "repository_url": "https://github.com/Avneet1710/AI-Guides",
+    "listing_api": "https://api.github.com/repos/Avneet1710/AI-Guides/contents?ref=main",
+    "behavior": "The homepage discovers PDFs directly from the repository whenever it loads. PDFs added or removed from the repository are reflected without editing the homepage.",
+    "description_behavior": "The current guide descriptions are maintained in the homepage. New PDFs automatically receive a title-based fallback description until a specific description is added."
   }
 }
