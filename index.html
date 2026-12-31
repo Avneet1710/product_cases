@@ -15,6 +15,7 @@ section{padding:68px 0}.section-head{display:flex;justify-content:space-between;
 .case{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px;box-shadow:0 12px 35px rgba(20,27,38,.045)}.case+.case{margin-top:18px}.tag{display:inline-block;color:#80672b;background:#f4f0e5;border:1px solid #e8dfc8;padding:4px 10px;border-radius:2px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.case h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:27px;letter-spacing:-.025em;margin:13px 0 8px}.case p{color:#596474;max-width:850px;margin:0}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:23px}.fact{padding:14px 15px;background:#faf9f6;border-left:2px solid var(--gold)}.fact strong{display:block;color:#7d6a3c;font-size:10px;text-transform:uppercase;letter-spacing:.1em}.fact span{display:block;font-weight:650;font-size:13px;margin-top:5px}.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:23px}.links a,.text-link{color:#80672b;font-weight:750;text-decoration:none;font-size:13px}.links a:hover,.text-link:hover{text-decoration:underline}
 .project-grid,.post-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.project{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;min-height:300px;box-shadow:0 10px 28px rgba(20,27,38,.035)}.project h3,.post h3,.guide h3{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:500;line-height:1.2;margin:13px 0 8px}.project p,.post p,.guide p{color:#596474;margin:0;font-size:14px}.project-insights{margin-top:18px;padding:14px 15px;background:#faf9f6;border-left:2px solid var(--gold)}.project-insights strong{display:block;color:#80672b;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.project-insights ul{margin:8px 0 0;padding-left:18px;color:#596474;font-size:13px;line-height:1.55}.project-insights li+li{margin-top:5px}.project-insights p{margin-top:7px;font-size:13px}.project .links{margin-top:auto;padding-top:20px}.meta{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8c7745;font-weight:800}.pending{color:#7b8490;font-size:12px;font-style:italic}
 .band{background:#ebe9e2}.post,.guide{background:rgba(255,255,255,.78);border:1px solid #dedbd2;padding:20px;border-radius:6px;display:flex;flex-direction:column;min-height:210px}.guide .links{margin-top:auto;padding-top:18px}.post h3,.guide h3{font-size:20px;margin:7px 0}.post .links,.guide .links{margin-top:13px}.profile-line{color:var(--muted);font-size:14px;margin:0 0 20px}
+.guide .guide-description{font-size:13px;line-height:1.55;margin:2px 0 14px}.guide .guide-file-info{font-size:11px;color:#87909a;letter-spacing:.02em}.guide .links{margin-top:auto}
 .guide-status{grid-column:1/-1;color:#596474;font-size:14px;margin:0;padding:8px 0}.guide-repository-link{grid-column:1/-1;display:inline-block}.guide .links{margin-top:18px}
 .journey-story{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(22px,4vw,42px);box-shadow:0 12px 35px rgba(20,27,38,.035)}.story-columns{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(220px,.75fr);gap:48px;align-items:start}.story-main p{color:#596474;margin:0 0 18px}.story-main .story-lead{font:21px/1.55 Georgia,"Times New Roman",serif;color:#303a48}.story-main h3{font:500 25px/1.2 Georgia,"Times New Roman",serif;margin:30px 0 12px}.story-main .story-close{font-weight:650;color:#303a48;padding-top:12px;border-top:1px solid var(--line)}.story-aside{display:grid;gap:12px;position:sticky;top:100px}.journey-card{background:#faf9f6;border:1px solid #e8e4da;padding:16px}.journey-card strong{display:block;font-size:14px;line-height:1.4;margin-top:6px}.journey-card p{font-size:12px;color:#687281;margin:7px 0 0}
 .credentials{display:grid;gap:12px;margin-top:20px}.credential{background:rgba(255,255,255,.72);border:1px solid #dedbd2;padding:14px 17px}.credential strong{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#92783b}.credential span{display:block;margin-top:4px;font-weight:650}
@@ -91,6 +92,23 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
   const repository = "AI-Guides";
   const branch = "main";
   const repositoryUrl = "https://github.com/" + owner + "/" + repository;
+  const guideDescriptions =   {
+    "Agent and Harness Engineering.pdf": "An overview of the tools, controls and testing practices that support the development of AI agents.",
+    "Agentic AI Frameworks.pdf": "Explore frameworks used to build agents, connect tools and coordinate multi-step tasks.",
+    "Agentic AI vs. AI Workflows.pdf": "Compare autonomous agent systems with predefined workflows and understand where each approach fits.",
+    "AI Infrastructure and Cost Optimisation.pdf": "Explore infrastructure choices and the trade-offs that affect the cost and scale of AI systems.",
+    "AI Observability and Monitoring.pdf": "An introduction to monitoring AI applications and understanding their behaviour in operation.",
+    "AI Safety and Guardrails.pdf": "Explore safeguards that help keep AI systems reliable and within intended boundaries.",
+    "Cloud Environments and Agentic AI Frameworks.pdf": "Understand how cloud environments support the development and operation of agentic AI applications.",
+    "Context Engineering and RAG.pdf": "Explore how context design and retrieval help language models use relevant information.",
+    "Databricks and PySpark.pdf": "An introduction to using Databricks and PySpark for data engineering and distributed processing.",
+    "Fine-Tuning and Model Training.pdf": "Explore model training and fine-tuning approaches for adapting models to particular tasks.",
+    "Geospatial Indexing and H3.pdf": "Learn how the H3 hexagonal grid can be used to index locations and work with geospatial data.",
+    "Inference Engineering.pdf": "An overview of model serving, inference workloads and ways to improve runtime efficiency.",
+    "LLM Evaluation.pdf": "Explore ways to assess the quality, reliability and performance of large language model applications.",
+    "The Lang Ecosystem.pdf": "Get an overview of the Lang tools and building blocks used to develop language model applications.",
+    "Tree-Based Models.pdf": "An introduction to tree-based machine learning methods for structured data and prediction."
+  };
   const contentsApi = "https://api.github.com/repos/" + owner + "/" + repository + "/contents";
   const grid = document.getElementById("guide-grid");
   const summary = document.getElementById("guide-summary");
@@ -183,7 +201,12 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
       heading.textContent = title;
 
       const description = document.createElement("p");
-      description.textContent = "PDF document" +
+      description.className = "guide-description";
+      description.textContent = guideDescriptions[fileName] || ("A short introduction to " + title + ".");
+
+      const fileInfo = document.createElement("p");
+      fileInfo.className = "guide-file-info";
+      fileInfo.textContent = "PDF" +
         (file.size ? " · " + (file.size / (1024 * 1024)).toFixed(1) + " MB" : "");
 
       const links = document.createElement("div");
@@ -196,7 +219,7 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
       viewLink.textContent = "Read PDF ↗";
 
       links.appendChild(viewLink);
-      card.append(meta, heading, description, links);
+      card.append(meta, heading, description, fileInfo, links);
       grid.appendChild(card);
     });
   } catch (error) {
