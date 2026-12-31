@@ -131,7 +131,7 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
 
     const pdfFiles = result.tree
       .filter(function (item) {
-        return item.type === "blob" && /\\.pdf$/i.test(item.path);
+        return item.type === "blob" && /\.pdf$/i.test(item.path);
       })
       .sort(function (a, b) {
         return a.path.localeCompare(b.path, undefined, { sensitivity: "base" });
@@ -151,10 +151,10 @@ footer{background:var(--navy);color:#aeb8c5;padding:25px 0;font-size:13px}footer
 
     pdfFiles.forEach(function (file) {
       const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
-      const viewUrl = "https://github.com/" + owner + "/" + repository + "/blob/" + branch + "/" + encodedPath;
+      const viewUrl = "https://raw.githubusercontent.com/" + owner + "/" + repository + "/" + branch + "/" + encodedPath;
       const downloadUrl = "https://github.com/" + owner + "/" + repository + "/raw/refs/heads/" + branch + "/" + encodedPath;
       const fileName = file.path.split("/").pop();
-      const title = fileName.replace(/\\.pdf$/i, "").replace(/[_-]+/g, " ").replace(/\\s+/g, " ").trim();
+      const title = fileName.replace(/\.pdf$/i, "").replace(/[_-]+/g, " ").replace(/\s+/g, " ").trim();
       const folder = file.path.includes("/") ? file.path.slice(0, file.path.lastIndexOf("/")) : "";
 
       const card = document.createElement("article");
